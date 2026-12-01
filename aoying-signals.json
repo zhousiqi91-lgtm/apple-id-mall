@@ -1,1 +1,122 @@
-{"channel":"https://t.me/shipan_jiankong","channelName":"币圈实盘监控 | 熬鹰 风寻","note":"纸上模拟信号，不是实盘。Telegram 帖子本身有延迟，NVDA 01:08 开仓，14:43 才发。OKX 上没有 NIULAI 合约，那一单会自动跳过。","openPositions":[{"dir":"long","leaderPrice":1694.04,"leverage":5,"quantity":1439.76,"symbol":"ETH"},{"dir":"long","leaderPrice":0.0036791928,"leverage":6,"quantity":40777242,"symbol":"PEPE"}],"signals":[{"dir":"long","id":"tg-4975","instId":"PEPE-USDT-SWAP","leaderPrice":0.0036791928,"leverage":6,"markPrice":0.00373289,"note":"自动轮询 t.me/shipan_jiankong 帖子 4975，1000PEPE 做多加仓，原仓位 27302333→现仓位 40777242（+13474909，+49.36%），均价 0.0036791928，当前价 0.00373289，浮盈 2189.74，保证金 25369.49","postId":4975,"quantity":40777242,"symbol":"PEPE","time":"2026-12-01 11:28","type":"add"},{"dir":"long","id":"tg-4971","instId":"PEPE-USDT-SWAP","leaderPrice":0.0036636087,"leverage":6,"markPrice":0.00366576,"note":"自动轮询 t.me/shipan_jiankong 帖子 4971，1000PEPE 做多新开仓，持仓 27302333，均价 0.0036636087，当前价 0.00366576，浮盈 58.97，保证金 16680.63","postId":4971,"quantity":27302333,"symbol":"PEPE","time":"2026-12-01 11:20","type":"open"},{"dir":"long","id":"tg-4969","instId":"ETH-USDT-SWAP","leaderPrice":1694.04,"leverage":5,"markPrice":1698.93,"note":"自动轮询 t.me/shipan_jiankong 帖子 4969，ETH 做多新开仓，持仓 1439.76，均价 1694.04，当前价 1698.93，浮盈 7035.19，保证金 489210.34","postId":4969,"quantity":1439.76,"symbol":"ETH","time":"2026-12-01 11:06","type":"open"}],"traderId":"5075281354358777856","traderName":"熬鹰资本","updatedAt":"2026-12-01T11:32:00+08:00","watermark":{"kopyonLastSeenCreatedAtMs":1795675360877,"telegramLastPostId":4975,"telegramLastPostOverall":4976}}
+{
+  "channel": "https://t.me/shipan_jiankong",
+  "channelName": "币圈实盘监控 | 熬鹰 风寻",
+  "note": "纸上模拟信号，不是实盘。Telegram 帖子本身有延迟，NVDA 01:08 开仓，14:43 才发。OKX 上没有 NIULAI 合约，那一单会自动跳过。",
+  "openPositions": [
+    {
+      "dir": "long",
+      "leaderPrice": 1694.04,
+      "leverage": 10,
+      "quantity": 1439.76,
+      "symbol": "ETH"
+    },
+    {
+      "dir": "long",
+      "leaderPrice": 0.0037137043,
+      "leverage": 10,
+      "quantity": 67336784,
+      "symbol": "PEPE"
+    },
+    {
+      "dir": "long",
+      "leaderPrice": 60445.55,
+      "leverage": 10,
+      "quantity": 39.39,
+      "symbol": "BTC"
+    }
+  ],
+  "signals": [
+    {
+      "dir": "long",
+      "id": "tg-4987",
+      "instId": "BTC-USDT-SWAP",
+      "leaderPrice": 60445.55,
+      "leverage": 10,
+      "markPrice": 60480.07,
+      "note": "自动轮询 t.me/shipan_jiankong 帖子 4987，BTC 做多加仓，原仓位 21.20→现仓位 39.39（+18.19，+85.80%），均价 60445.55，当前价 60480.07，浮盈 1359.59，保证金 238255.17",
+      "postId": 4987,
+      "quantity": 39.39,
+      "symbol": "BTC",
+      "time": "2026-12-01 11:36",
+      "type": "add"
+    },
+    {
+      "dir": "long",
+      "id": "tg-4985",
+      "instId": "PEPE-USDT-SWAP",
+      "leaderPrice": 0.0037137043,
+      "leverage": 10,
+      "markPrice": 0.00381452,
+      "note": "自动轮询 t.me/shipan_jiankong 帖子 4985，1000PEPE 做多加仓，原仓位 54116266→现仓位 67336784（+13220518，+24.43%），均价 0.0037137043，当前价 0.00381452，浮盈 6788.89，保证金 25685.75",
+      "postId": 4985,
+      "quantity": 67336784,
+      "symbol": "PEPE",
+      "time": "2026-12-01 11:36",
+      "type": "add"
+    },
+    {
+      "dir": "long",
+      "id": "tg-4981",
+      "instId": "BTC-USDT-SWAP",
+      "leaderPrice": 60420.98,
+      "leverage": 10,
+      "markPrice": 60422.2,
+      "note": "自动轮询 t.me/shipan_jiankong 帖子 4981，BTC 做多新开仓，持仓 21.20，均价 60420.98，当前价 60422.20，浮盈 25.96，保证金 128089.02",
+      "postId": 4981,
+      "quantity": 21.2,
+      "symbol": "BTC",
+      "time": "2026-12-01 11:35",
+      "type": "open"
+    },
+    {
+      "dir": "long",
+      "id": "tg-4977",
+      "instId": "PEPE-USDT-SWAP",
+      "leaderPrice": 0.0036965558,
+      "leverage": 6,
+      "markPrice": 0.003793,
+      "note": "自动轮询 t.me/shipan_jiankong 帖子 4977，1000PEPE 做多加仓，原仓位 40777242→现仓位 54116266（+13339024，+32.71%），均价 0.0036965558，当前价 0.003793，浮盈 5219.51，保证金 34210.50",
+      "postId": 4977,
+      "quantity": 54116266,
+      "symbol": "PEPE",
+      "time": "2026-12-01 11:31",
+      "type": "add"
+    },
+    {
+      "dir": "long",
+      "id": "tg-4971",
+      "instId": "PEPE-USDT-SWAP",
+      "leaderPrice": 0.0036636087,
+      "leverage": 6,
+      "markPrice": 0.00366576,
+      "note": "自动轮询 t.me/shipan_jiankong 帖子 4971，1000PEPE 做多新开仓，持仓 27302333，均价 0.0036636087，当前价 0.00366576，浮盈 58.97，保证金 16680.63",
+      "postId": 4971,
+      "quantity": 27302333,
+      "symbol": "PEPE",
+      "time": "2026-12-01 11:20",
+      "type": "open"
+    },
+    {
+      "dir": "long",
+      "id": "tg-4969",
+      "instId": "ETH-USDT-SWAP",
+      "leaderPrice": 1694.04,
+      "leverage": 5,
+      "markPrice": 1698.93,
+      "note": "自动轮询 t.me/shipan_jiankong 帖子 4969，ETH 做多新开仓，持仓 1439.76，均价 1694.04，当前价 1698.93，浮盈 7035.19，保证金 489210.34",
+      "postId": 4969,
+      "quantity": 1439.76,
+      "symbol": "ETH",
+      "time": "2026-12-01 11:06",
+      "type": "open"
+    }
+  ],
+  "traderId": "5075281354358777856",
+  "traderName": "熬鹰资本",
+  "updatedAt": "2026-12-01T11:40:00+08:00",
+  "watermark": {
+    "kopyonLastSeenCreatedAtMs": 1795675360877,
+    "telegramLastPostId": 4987,
+    "telegramLastPostOverall": 4988
+  }
+}
